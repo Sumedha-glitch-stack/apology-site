@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Relationship System</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#0b0f1a;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+.box{
+  background:#111827;
+  padding:25px;
+  border-radius:18px;
+  max-width:420px;
+  margin:auto;
+  box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+button{
+  display:block;
+  width:100%;
+  margin:12px 0;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  background:#ef4444;
+  color:white;
+}
+button:hover{
+  background:#22c55e;
+}
+.small{
+  font-size:13px;
+  opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="game">
+  <h2>🚨 Relationship Emergency Portal</h2>
+  <p>Dear <b>Vimarsh</b>,</p>
+  <p>You have received 1 (one) dramatic apology from:</p>
+  <h3>Sumedha.exe</h3>
+
+  <p>Select your mood:</p>
+
+  <button onclick="angry()">Stay angry (ego mode)</button>
+  <button onclick="cool()">Act cool but read</button>
+  <button onclick="soft()">Okay fine… open</button>
+
+  <p class="small">Warning: ignoring may cause girlfriend overthinking</p>
+</div>
+
+<script>
+
+function angry(){
+document.getElementById("game").innerHTML = `
+<h2>🧨 Angry Mode Activated</h2>
+<p>System note:</p>
+<p>Vimarsh is currently in <b>sad + irritated + dramatic hero</b> state.</p>
+
+<p>Fix required:</p>
+<p>• One conversation</p>
+<p>• Maybe one hug</p>
+<p>• Definitely less attitude</p>
+
+<button onclick="soft()">Fine… continue</button>
+`;
+}
+
+function cool(){
+document.getElementById("game").innerHTML = `
+<h2>Opening Message…</h2>
+<p>Inside you find:</p>
+<p>• 1 overthinking girl</p>
+<p>• 1 genuine sorry</p>
+<p>• 1 idiot named Sumedha</p>
+
+<p>She would like to inform you:</p>
+<p>"I don't like when you're sad. Even if you're angry at me."</p>
+
+<button onclick="final()">Continue</button>
+`;
+}
+
+function soft(){
+document.getElementById("game").innerHTML = `
+<h2>🔓 Emotional Damage Unlocked</h2>
+<p>Truth:</p>
+<p>I was annoying.</p>
+<p>I talk too much.</p>
+<p>I still like you though.</p>
+
+<p>And you being sad is very illegal.</p>
+
+<p><b>Reward unlocked:</b></p>
+<p>Unlimited hug coupon from Sumedha 🤍</p>
+
+<button onclick="final()">Finish</button>
+`;
+}
+
+function final(){
+document.getElementById("game").innerHTML = `
+<h2>🏁 Game Completed</h2>
+
+<p>Achievement unlocked:</p>
+<h3>Vimarsh — still the favorite person</h3>
+
+<p>Side quest available:</p>
+<p>Talk to Sumedha when ready.</p>
+
+<p class="small">She is currently pretending to be strong but actually soft.</p>
+
+<button onclick="restart()">Replay drama</button>
+`;
+}
+
+function restart(){
+location.reload();
+}
+
+</script>
+
+</body>
+</html>
